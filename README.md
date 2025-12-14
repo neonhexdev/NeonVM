@@ -1,2 +1,2 @@
 # NeonVM
-A small interpretor design for interpreting JavaScript like file.
+A small interpretor designed for interpreting JavaScript like code file.
